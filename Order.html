@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trinity Brew Café</title>
+<link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<nav class="top-nav">
+  <a href="SITE.html">Home</a>
+</nav>
+
+<section class="menu">
+  <h2>Order</h2>
+  <p class="menu-subtitle">Crafted with passion, served with love</p>
+  
+
+  <!-- ☕ COFFEE SECTION -->
+  <h3 class="category-title">☕ Premium Coffee</h3>
+  <div class="menu-grid">
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://images.unsplash.com/photo-1579992357154-faf4bde95b3d?w=600" alt="Espresso">
+      </div>
+      <div class="item-content">
+        <h3>Espresso</h3>
+        <span class="price">₱120</span>
+        <div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://images.unsplash.com/photo-1557006021-b85faa2bc5e2?w=600" alt="Cappuccino">
+      </div>
+      <div class="item-content">
+        <h3>Cappuccino</h3>
+        <span class="price">₱150</span>
+
+<div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=600" alt="Latte">
+      </div>
+      <div class="item-content">
+        <h3>Latte</h3>
+        
+        <span class="price">₱145</span>
+<div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600" alt="Americano">
+      </div>
+      <div class="item-content">
+        <h3>Americano</h3>
+        
+        <span class="price">₱130</span>
+<div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 🥐 PASTRIES SECTION -->
+  <h3 class="category-title">🥐 Fresh Pastries</h3>
+  <div class="menu-grid">
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://cdn.pixabay.com/photo/2022/11/10/17/08/cinnamon-rolls-7583282_1280.jpg" alt="Cinnamon Roll">
+      </div>
+      <div class="item-content">
+        <h3>Cinnamon Roll</h3>
+        
+        <span class="price">₱95</span>
+<div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://images.unsplash.com/photo-1568051243851-f9b136146e97?w=600" alt="Belgian Waffle">
+      </div>
+      <div class="item-content">
+        <h3>Belgian Waffle</h3>
+        
+        <span class="price">₱180</span>
+<div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Croissant">
+      </div>
+      <div class="item-content">
+        <h3>Croissant</h3>
+        
+        <span class="price">₱85</span>
+<div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 🍰 CAKES SECTION -->
+  <h3 class="category-title">🍰 Decadent Cakes</h3>
+  <div class="menu-grid">
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate Cake">
+      </div>
+      <div class="item-content">
+        <h3>Chocolate Cake</h3>
+        
+        <span class="price">₱165</span>
+<div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600" alt="Cheesecake">
+      </div>
+      <div class="item-content">
+        <h3>Cheesecake</h3>
+        
+        <span class="price">₱175</span>
+<div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <div class="item-image">
+        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600" alt="Tiramisu">
+      </div>
+      <div class="item-content">
+        <h3>Tiramisu</h3>
+        
+        <span class="price">₱185</span>
+<div class="qty-wrapper">
+  <span class="qty-text"></span>
+  <button class="qty-btn" onclick="decreaseQty(this)">−</button>
+  <input type="number" class="qty-input" value="0" min="0">
+  <button class="qty-btn" onclick="increaseQty(this)">+</button>
+</div>
+
+      </div>
+    </div>
+
+  </div>
+
+
+
+
+</section>
+
+
+<section class="menu">
+  <button onclick="saveOrder()" class="qty-btn">Complete Order</button>
+</section>
+
+
+<footer>
+  <p>© 2026 Trinity Brew Café | Brewed Together ☕</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>

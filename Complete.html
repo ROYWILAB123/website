@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Summary | Trinity Brew Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Trinity Brew Café</h2>
+  <p>Order Summary</p>
+  <nav class="top-nav">
+    <a href="Order.html">Back to Menu</a>
+  </nav>
+</header>
+
+<section class="menu">
+  <h2>Your Order</h2>
+  <div id="receipt-items">
+  </div>
+  <h3>Total: <span id="receipt-total" data-total="0">₱0</span></h3> 
+    
+    <button onclick="proceedPayment()" class="qty-btn">Proceed to Payment</button>
+</section>
+
+<footer>
+  <p>© 2026 Trinity Brew Café | Brewed Together ☕</p>
+</footer>
+
+<script src="receipt.js"></script>
+</body>
+</html>

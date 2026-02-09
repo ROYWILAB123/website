@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment | Trinity Brew Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Trinity Brew Café</h2>
+  <p>Payment</p>
+  <nav class="top-nav">
+    <a href="complete.html">Back</a>
+  </nav>
+</header>
+
+<section class="menu">
+  <h2>Payment Method</h2>
+
+  <label>
+    Name:
+    <input type="text" id="customer-name" placeholder="Your name">
+  </label><br><br>
+
+  <label>
+    Cash Amount (₱):
+    <input type="number" id="cash-input" placeholder="Enter cash given">
+  </label><br><br>
+
+  <button class="qty-btn" onclick="generateReceipt()">Pay & Generate Receipt</button>
+
+  <div id="final-receipt" style="margin-top: 30px;"></div>
+</section>
+
+<footer>
+  <p>© 2026 Trinity Brew Café | Brewed Together ☕</p>
+</footer>
+
+<script>
+function generateReceipt() {
+  const order = JSON.parse(localStorage.getItem("trinityOrder")) || [];
+  const name = document.getElementById("customer-name").value || "Customer";
+  const cash = parseInt(document.getElementById("cash-input").value) || 0;
+
+  let total = order.reduce((sum, item) => sum + item.price * item.qty, 0);
+  let change = cash - total;
+
+  let receiptHTML = `<h3>Receipt for ${name}</h3><ul>`;
+  order.forEach(item => {
+    receiptHTML += `<li>${item.name} x${item.qty} = ₱${item.price * item.qty}</li>`;
+  });
+  receiptHTML += `</ul><p>Total: ₱${total}</p>`;
+  receiptHTML += `<p>Cash: ₱${cash}</p>`;
+  receiptHTML += `<p>Change: ₱${change >= 0 ? change : 0}</p>`;
+
+  document.getElementById("final-receipt").innerHTML = receiptHTML;
+
+  // Clear localStorage after payment
+  localStorage.removeItem("trinityOrder");
+}
+</script>
+
+</body>
+</html>
